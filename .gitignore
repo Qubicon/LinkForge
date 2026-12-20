@@ -1,14 +1,27 @@
 # Java / Maven
 target/
 *.class
+*.log
+
+# JVM diagnostic files
+hs_err_pid*
+replay_pid*
+*.hprof
 
 # IntelliJ IDEA
 .idea/
 *.iml
+out/
 
-# Node.js
+# VS Code
+.vscode/
+
+# Node.js / React
 node_modules/
 dist/
+coverage/
+*.tsbuildinfo
+npm-debug.log*
 
 # Environment variables
 .env
@@ -20,6 +33,22 @@ dist/
 *.tfstate
 *.tfstate.*
 *.tfvars
+*.tfvars.json
+*.tfplan
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Credentials
+*.key
+*.p12
+*.jks
+
+# Python
+__pycache__/
+.venv/
 
 # Operating system
 .DS_Store
